@@ -1,0 +1,1 @@
+Honeypot minimal; isoler la machine; supervision requise.
